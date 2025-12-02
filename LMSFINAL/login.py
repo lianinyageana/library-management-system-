@@ -87,18 +87,6 @@ def open_login_window():
         selectcolor="white"
     ).pack(side="left")
 
-    forgot_btn = tk.Button(
-        row, text="Forgot password?",
-        bg="white",
-        fg="#5d5fef",
-        font=("Segoe UI", 10),
-        bd=0,
-        cursor="hand2"
-    )
-    forgot_btn.bind("<Enter>", lambda e: forgot_btn.config(font=("Segoe UI", 10, "underline")))
-    forgot_btn.bind("<Leave>", lambda e: forgot_btn.config(font=("Segoe UI", 10)))
-    forgot_btn.pack(side="right")
-
     # Login logic (MODIFIED FOR STUDENT PORTAL LAUNCH)
     def login_user():
         username = username_entry.get().strip()
